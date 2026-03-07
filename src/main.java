@@ -1,11 +1,17 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println(String.join("", " ****", " ****", " *****", " ****", " "));
-        System.out.println(String.join("", "* *", "* *", "* ", "* *"));
-        System.out.println(String.join("", "* *", "* *", "* ", "* *"));
-        System.out.println(String.join("", "* *", "* *", "*****", "**** "));
-        System.out.println(String.join("", "* *", "* *", "* ", "* "));
-        System.out.println(String.join("", "* *", "* *", "* ", "* "));
-        System.out.println(String.join("", " ****", " ****", "* ", "**** "));
+        String[] oopsBanner = {
+            String.join("", " ****", " ****", " *****", " ****", " "),
+            String.join("", "* *", "* *", "* ", "* *"),
+            String.join("", "* *", "* *", "* ", "* *"),
+            String.join("", "* *", "* *", "*****", "**** "),
+            String.join("", "* *", "* *", "* ", "* "),
+            String.join("", "* *", "* *", "* ", "* "),
+            String.join("", " ****", " ****", "* ", "**** ")
+        };
+
+        for (String line : oopsBanner) {
+            System.out.println(line);
+        }
     }
 }
